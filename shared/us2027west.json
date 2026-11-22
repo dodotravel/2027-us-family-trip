@@ -338,11 +338,11 @@
         "hh": 1,
         "mm": 30,
         "place": "페이지 도착 · 점심 & 호텔 체크인",
-        "memo": "페이지 1박 (5/3 월 ~ 5/4 화) — 예약 확정\n• La Quinta Inn & Suites by Wyndham Page at Lake Powell (아고다 1799272942)\n• 2 Queen Beds · 조식 포함 · 총 $142.12 (세금 포함 · 성인 2+아동 1)\n• 현지 추가 비용: 세금·봉사료 $20.55 포함 — 리조트피·추가 숙박세·도시세 없음 / 보증금 별도 기재 없음(체크인 시 신용카드 제시)\n• 결제: 2027-04-29 자동결제(••••0017) / 무료취소 2027-04-30 23:59 (페이지 현지시간)\n• 주소: 70 Kaibab Rd, Page, AZ 86040 · ☎ +1 928-645-9898 (공식 홈페이지 928-608-5327)\n• 체크인 15:00 — 다음 날 09:30 체크아웃 후 10:30 앤텔롭 캐년 X 투어, 조식 챙겨 나가기",
-        "pinName": "La Quinta Inn & Suites by Wyndham Page at Lake Powell",
-        "url": "https://www.google.com/maps/search/?api=1&query=La+Quinta+Inn+%26+Suites+by+Wyndham+Page+at+Lake+Powell",
-        "lat": 36.905596,
-        "lng": -111.4761954,
+        "memo": "페이지 1박 (5/3 월 ~ 5/4 화) — 예약 확정\n• Home2 Suites by Hilton Page Lake Powell (아고다 1801205849 · 예약 참조 88210746)\n• 2 QUEEN BEDS STUDIO NONSMOKING (스튜디오 퀸베드 2개) · 조식·무료 Wi-Fi 포함\n• 성인 2+아동 1(12세) · 금연·트윈베드 요청 · 대표 투숙객 DO HEE KIM\n• 요금: 객실 $148.24 + 세금·봉사료 $26.85 = 총 $175.09 (세금·제반요금 포함)\n• 현지 추가 비용: 확정서 기준 리조트피·추가 숙박세·도시세 기재 없음 / 보증금 별도 표기 없음(체크인 시 신용카드 제시)\n• 결제: 2027-04-26 자동결제(••••0017) / 무료취소 2027-04-27 23:59(페이지 현지)까지, 4/28 00:00부터 환불 불가\n• 주소: 681 Scenic View Rd, Page, AZ 86040 · ☎ +1 928-212-3736\n• 체크인 15:00 / 체크아웃 11:00 — 다음 날 09:30 체크아웃 후 10:30 앤텔롭 캐년 X 투어, 조식 챙겨 나가기",
+        "pinName": "Home2 Suites by Hilton Page Lake Powell",
+        "url": "https://www.google.com/maps/search/?api=1&query=Home2+Suites+by+Hilton+Page+Lake+Powell",
+        "lat": 36.9209747,
+        "lng": -111.474411,
         "sub": []
       },
       {
@@ -392,7 +392,7 @@
         "hh": 0,
         "mm": 30,
         "place": "페이지 체크아웃 → 앤텔롭 캐년 X 체크인 장소 이동",
-        "memo": "호텔 조식 후 체크아웃, 차로 약 15분\n• 투어 30분 전 도착 (10:30 슬롯이면 10:00 체크인)",
+        "memo": "Home2 Suites 조식 후 09:30 체크아웃(정식 체크아웃 11:00), 앤텔롭 캐년 X까지 차로 약 15분\n• 투어 30분 전 도착 (10:30 슬롯이면 10:00 체크인)",
         "pinName": "Taadidiin Tours Antelope Canyon X",
         "url": "https://www.google.com/maps/search/?api=1&query=Taadidiin+Tours+Antelope+Canyon+X",
         "lat": 36.8522,
@@ -726,9 +726,9 @@
       {
         "id": "exp_pre_07",
         "cat": "lodging",
-        "amount": 142.12,
+        "amount": 175.09,
         "cur": "LOCAL",
-        "memo": "페이지 라킨타 1박 5/3~4 · 세금 포함, 리조트피·추가 도시세 없음"
+        "memo": "페이지 Home2 Suites 1박 5/3~4 · 1801205849 · 세금 포함, 리조트피·추가 도시세 없음"
       },
       {
         "id": "exp_pre_08",
@@ -762,5 +762,5 @@
     "7": [],
     "8": []
   },
-  "version": 13
+  "version": 14
 }
