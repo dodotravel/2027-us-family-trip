@@ -8,6 +8,17 @@
     "페이지",
     "그랜드캐년"
   ],
+  "dayCities": [
+    "로스앤젤레스",
+    "로스앤젤레스",
+    "로스앤젤레스",
+    "로스앤젤레스",
+    "라스베이거스",
+    "페이지",
+    "그랜드캐년",
+    "라스베이거스",
+    "라스베이거스"
+  ],
   "title": "🇺🇸 2027 미국 서부 가족여행",
   "start": "2027-04-28",
   "end": "2027-05-06",
@@ -46,7 +57,7 @@
         "place": "LAX 입국심사 & 렌터카 수령",
         "hh": 1,
         "mm": 30,
-        "memo": "입국 심사 및 수하물 수령\n렌터카 셔틀 탑승 후 차량 픽업 (국제면허증, 신용카드 지참)",
+        "memo": "입국 심사·수하물 수령 후 SIXT 셔틀(보라색 기둥, 24시간)로 렌터카 센터 이동\n• SIXT 예약 #9742148136 · 4/28 10:00 LAX 픽업 → 5/6 22:00 LAS 반납 (9일, 편도)\n• Fullsize Elite Sedan (BMW 3시리즈 또는 동급, 5인승) · Cover The Car & Liability 자기부담금 0\n• 총 $956.75 (대여 $669.12 + 보험 $125.77 + 수수료·세금 $161.85) · 주행거리 무제한·GPS 포함\n• 픽업 시 $200 보증금 홀드(반납 후 해제) · 국제면허증·여권·신용카드 지참 · 캘리포니아는 배우자 추가운전자 무료\n• 2027-04-28까지 무료취소 · 항공편 번호(YP101) 등록해 두면 지연 시 24시간 차량 유지",
         "pinName": "LAX Rental Car Center",
         "url": "https://www.google.com/maps/search/?api=1&query=LAX+Rental+Car",
         "lat": 33.9415889,
@@ -187,7 +198,7 @@
         "hh": 4,
         "mm": 0,
         "place": "LA 후반 2박 숙소 체크인 & 자유 휴식",
-        "memo": "3일차 오후는 일정을 비우고 여유롭게 휴식 (도희 님 요청)\n• LA 후반 2박 숙소(4/30~5/2)는 아직 미예약 — 예산 1박 40만 원\n• 다음날 라스베이거스 장거리 이동 대비 컨디션 조절 & 짐 정리",
+        "memo": "3일차 오후는 일정을 비우고 여유롭게 휴식 (도희 님 요청)\n• LA 후반 2박 숙소(4/30~5/2)는 아직 미예약 — 예산 1박 40만 원\n• 5/1 캐년 선행 변형용 Maswik Lodge 6346044278 $440.09 예비 예약 있음 (4/28 23:59 MST까지 무료취소)\n• 다음날 라스베이거스 장거리 이동 대비 컨디션 조절 & 짐 정리",
         "pinName": "Los Angeles",
         "url": "https://www.google.com/maps/search/?api=1&query=Los+Angeles",
         "lat": 34.0522342,
@@ -228,7 +239,7 @@
         "id": "d4_03",
         "time": "20:30",
         "place": "LA 마지막 밤 & 내일 라스베이거스 이동 짐 정리",
-        "memo": "내일 모하비 사막 장거리 운전 준비 (차량 주유 & 생수·간식 장보기)",
+        "memo": "내일 모하비 사막 장거리 운전 준비 (차량 주유 & 생수·간식 장보기)\n• 5/1 밤 캐년으로 먼저 갈 변형이면 Maswik Lodge 6346044278($440.09) 사용, LA에 남으면 5/2 00:00 전 취소",
         "pinName": "Los Angeles",
         "url": "https://www.google.com/maps/search/?api=1&query=Los+Angeles",
         "lat": 34.0522342,
@@ -472,7 +483,7 @@
         "id": "d7_07",
         "time": "19:30",
         "place": "그랜드캐년 공원 내 숙소 체크인 (Maswik Lodge South)",
-        "memo": "그랜드캐년 1박 (5/4 화 ~ 5/5 수) — 공원 안 숙소 확정\n• Maswik Lodge South(2022년 신축 동) 2퀸 · Booking.com 5666880870 · 총 $400.53 (세금 포함)\n• 현지 추가 비용: 기타 세금 $27.94 포함 — 리조트피·추가 도시세 없음 (숙소 청구서에는 Booking.com 부담 $32.40을 뺀 $432.93으로 표시, 1킹은 $475.69) / 보증금 별도 없음(체크인 시 신용카드 제시)\n• 대안 예약 1킹 키치넷 5699297535 $440.09 — 둘 다 2027-05-01 23:59(MST)까지 무료취소, 최종 1건만 남기고 나머지 취소\n• 체크인 15:00 / 체크아웃 11:00 · 조식 미포함(푸드코트·매점 이용)\n• 주소: 202 South Village Loop, Grand Canyon Village, AZ 86023 · ☎ +1 928-638-2631\n• 림 산책로 도보 5~7분, 엘리베이터·실내 복도\n• 밤하늘 별·은하수 관측 (공원은 국제 다크스카이 파크)",
+        "memo": "그랜드캐년 1박 (5/4 화 ~ 5/5 수) — 공원 안 숙소 확정\n• Maswik Lodge South(2022년 신축 동) 2퀸 · Booking.com 5666880870 · 총 $400.53 (세금 포함)\n• 현지 추가 비용: 기타 세금 $27.94 포함 — 리조트피·추가 도시세 없음 (숙소 청구서에는 Booking.com 부담 $32.40을 뺀 $432.93으로 표시, 1킹은 $475.69) / 보증금 별도 없음(체크인 시 신용카드 제시)\n• 정리 대기 예약: Red Feather Lodge 1800856455 $199.54(5/1까지 무료취소) · Maswik South 1킹 6053325754 $475.69 — 위 $400.53 1건만 남기고 취소 예정 (5699297535는 11-25 취소 완료)\n• 체크인 15:00 / 체크아웃 11:00 · 조식 미포함(푸드코트·매점 이용)\n• 주소: 202 South Village Loop, Grand Canyon Village, AZ 86023 · ☎ +1 928-638-2631\n• 림 산책로 도보 5~7분, 엘리베이터·실내 복도\n• 밤하늘 별·은하수 관측 (공원은 국제 다크스카이 파크)",
         "pinName": "Maswik Lodge - Inside the Park",
         "url": "https://www.google.com/maps/search/?api=1&query=Maswik+Lodge+Grand+Canyon",
         "lat": 36.0536965,
@@ -541,12 +552,12 @@
         "end": "16:00",
         "hh": 1,
         "mm": 0,
-        "place": "폰텐블로 라스베이거스 (Fontainebleau Las Vegas) 체크인",
-        "memo": "폰텐블로 1박 (5/5 수 ~ 5/6 목) — 아고다 예약 확정 1799913851\n• 블루 퀸룸(Bleu Queen Room) · 성인 2+아동 1(12세) · 금연·트윈베드 요청\n• 대표 투숙객 DO HEE KIM · 체크인 15:00 / 체크아웃 11:00\n• 요금: 룸 $136.75 + 세금·수수료 $18.30 = $155.05 (2027-04-30 자동결제 ••••0017)\n• 현지 추가 비용: 리조트피 $62.36 현장 결제 ($55/박+현지세 · 셀프주차·Wi-Fi·피트니스 포함) → 총 $217.41 / 별도 도시세 없음\n• 보증금: 신용카드 정책상 첫 1박 요금+세금 $155.05를 카드로 보증(체크인 시 결제)\n• 무료취소 2027-05-01 23:59(라스베이거스 현지시간)까지 / 5/2 00:00부터 환불 불가\n• 주소: 2777 S Las Vegas Blvd, Las Vegas, NV 89109\n• ☎ 아고다 확인번호 +1 833-702-7676 · 호텔 대표 702-678-7777\n• 스트립 북단 — 윈/앙코르 도보 건너편, 미쉐린 키 수상 호텔",
-        "pinName": "Fontainebleau Las Vegas",
-        "url": "https://www.google.com/maps/search/?api=1&query=Fontainebleau+Las+Vegas",
-        "lat": 36.1374,
-        "lng": -115.1594,
+        "place": "ARIA by MGM (라스베이거스) 체크인",
+        "memo": "라스베이거스 1박 (5/5 수 ~ 5/6 목) — 아고다 예약 확정 1805594863\n• 디럭스 2 퀸룸 · 성인 2+아동 1(12세) · 금연·트윈베드 요청 · 대표 투숙객 DO HEE KIM\n• 주소: 3730 Las Vegas Blvd South, Las Vegas, NV 89158 · 시티센터(크리스탈 몰·벨라지오 도보권)\n• 체크인 15:00 / 체크아웃 11:00\n• 요금: 객실 $170.24 + 세금·봉사료 $22.78 = $193.02 오늘 결제(••••0017)\n• 현지 추가: 리조트피 $62.36 숙소 결제 → 총 $255.38 / 별도 도시세 없음\n• 보증금: 객실 1박당 $150 부대비용 보증(체크인 시 카드, 청구 아님)\n• 냉장고 요청 시 1박 $40 — 1박이라 생략 권장\n• 무료취소 2027-05-01 23:59(라스베이거스 현지)까지 / 5/2 00:00부터 환불 불가·노쇼 100%\n• 폰텐블로 1799913851($217.41)·브다라 1800801241($265.47)은 예비 — ARIA 확정으로 취소 정리",
+        "pinName": "ARIA Resort & Casino",
+        "url": "https://www.google.com/maps/search/?api=1&query=ARIA+Resort+%26+Casino+3730+Las+Vegas+Blvd+S",
+        "lat": 36.1072,
+        "lng": -115.1756,
         "sub": []
       },
       {
@@ -555,12 +566,12 @@
         "end": "18:30",
         "hh": 2,
         "mm": 0,
-        "place": "폰텐블로 수영장 & 노스 스트립 산책",
-        "memo": "장거리 운전 후 휴식 — 폰텐블로 야외 수영장(5월 운영)과 스파\n• 수영복·선크림은 차에 두지 말고 객실로\n• 노스 스트립: 윈/앙코르 도보 건너편, 패션쇼 몰은 도보 15분·차 5분\n• 중앙 스트립(크리스탈 몰·벨라지오)은 차로 10분 — 오늘은 북단 위주로 정리",
-        "pinName": "Fontainebleau Las Vegas",
-        "url": "https://www.google.com/maps/search/?api=1&query=Fontainebleau+Las+Vegas",
-        "lat": 36.1374,
-        "lng": -115.1594,
+        "place": "ARIA 수영장 & 시티센터 산책",
+        "memo": "장거리 운전 후 휴식 — ARIA 야외 수영장(5월 운영)과 스파\n• 수영복·선크림은 차에 두지 말고 객실로\n• 시티센터: 크리스탈 몰 연결, 벨라지오 분수 도보 10~15분, 파크 MGM·뉴욕뉴욕 트램\n• 스트립 중앙이라 저녁 이동이 편함 — 5/6 오전 브런치 후보 위키드 스푼도 코스모폴리탄 건너편",
+        "pinName": "ARIA Resort & Casino",
+        "url": "https://www.google.com/maps/search/?api=1&query=ARIA+Resort+%26+Casino+Las+Vegas",
+        "lat": 36.1072,
+        "lng": -115.1756,
         "sub": []
       },
       {
@@ -570,7 +581,7 @@
         "hh": 2,
         "mm": 30,
         "place": "라스베이거스 마지막 저녁 & 스트립 야경",
-        "memo": "여행 마지막 저녁 — 폰텐블로 내 마더 울프(이탈리안)·돈스 프라임(스테이크)·코모도(아시안) 예약 권장\n• 스피어는 북단(폰텐블로~윈) 구간에서 가장 가깝게 보임 — 스트립 야경 산책\n• 벨라지오 분수 쇼는 차로 10분(6km) — 왕복 이동 시간 고려해 선택\n• 내일 11:00 체크아웃이라 무리하지 않기",
+        "memo": "여행 마지막 저녁 — ARIA·시티센터 레스토랑(장 조르주·카본·쥘리안 세라팽 등) 예약 권장\n• 벨라지오 분수 쇼 도보 10~15분 (15분 간격)\n• 스피어는 중앙 스트립에서 차로 10분 — 왕복 이동 시간 고려해 선택\n• 내일 11:00 체크아웃이라 무리하지 않기",
         "pinName": "Fountains of Bellagio",
         "url": "https://www.google.com/maps/search/?api=1&query=Fountains+of+Bellagio",
         "lat": 36.1126,
@@ -586,11 +597,11 @@
         "hh": 2,
         "mm": 0,
         "place": "여유로운 아침 · 수영장/스파 & 짐 정리 (11:00 체크아웃)",
-        "memo": "폰텐블로 체크아웃 11:00 — 레이트 체크아웃 없이 정시 체크아웃\n• 오전 수영장·스파 후 10:30까지 짐 정리\n• 11:00 체크아웃하며 차에 짐 싣기, 리조트피 $62.36 정산 확인\n• 기념품·영수증 확인 / 23:50 비행이라 오전은 여유롭게",
-        "pinName": "Fontainebleau Las Vegas",
-        "url": "https://www.google.com/maps/search/?api=1&query=Fontainebleau+Las+Vegas",
-        "lat": 36.1374,
-        "lng": -115.1594,
+        "memo": "ARIA 체크아웃 11:00 — 레이트 체크아웃 없이 정시 체크아웃\n• 오전 수영장·스파 후 10:30까지 짐 정리\n• 11:00 체크아웃하며 차에 짐 싣기, 리조트피 $62.36 정산·보증금 $150 해제 확인\n• 기념품·영수증 확인 / 23:50 비행이라 오전은 여유롭게",
+        "pinName": "ARIA Resort & Casino",
+        "url": "https://www.google.com/maps/search/?api=1&query=ARIA+Resort+%26+Casino+Las+Vegas",
+        "lat": 36.1072,
+        "lng": -115.1756,
         "sub": []
       },
       {
@@ -599,12 +610,12 @@
         "end": "13:00",
         "hh": 2,
         "mm": 0,
-        "place": "노스 스트립 마지막 쇼핑 & 브런치 (패션쇼 몰)",
-        "memo": "패션쇼 라스베이거스 (3200 S Las Vegas Blvd) — 폰텐블로에서 차 5분·도보 15분, 10:00 오픈\n• 노드스트롬·메이시스·애플 등, 윈/앙코르 에스플러네이드도 도보권\n• 면세 한도(미국 1인 $800) 확인 — 영수증 모아 두기",
-        "pinName": "Fashion Show Las Vegas",
-        "url": "https://www.google.com/maps/search/?api=1&query=Fashion+Show+Las+Vegas",
-        "lat": 36.1275,
-        "lng": -115.1712,
+        "place": "크리스탈 몰 쇼핑 & 위키드 스푼 브런치",
+        "memo": "더 숍스 앳 크리스탈스 (ARIA와 연결, 10:00 오픈) — 루이비통·프라다·애플 등\n• 브런치: 코스모폴리탄 위키드 스푼(건너편 도보 10분, $54.99~59.99) 또는 ARIA 뷔페·카페\n• 면세 한도(미국 1인 $800) 확인 — 영수증 모아 두기",
+        "pinName": "The Shops at Crystals",
+        "url": "https://www.google.com/maps/search/?api=1&query=The+Shops+at+Crystals+Las+Vegas",
+        "lat": 36.1075,
+        "lng": -115.1742,
         "sub": []
       },
       {
@@ -614,7 +625,7 @@
         "hh": 1,
         "mm": 30,
         "place": "점심 식사 & 주유 → 렌터카 반납 준비",
-        "memo": "폰텐블로에서 11:00 체크아웃해 짐은 이미 차에 실은 상태 — 13:00경 점심\n• 공항 방면(패러다이스 로드) 식당에서 점심, 반납 전 만땅 주유\n• 15:30 Rental Car Center 반납 → 무료 셔틀로 터미널 3 (약 10분)",
+        "memo": "ARIA에서 11:00 체크아웃해 짐은 이미 차에 실은 상태 — 13:00경 점심\n• 공항 방면(패러다이스 로드) 식당에서 점심, 반납 전 만땅 주유\n• SIXT 예약 반납 시각은 5/6 22:00 — 일정상 15:30 조기 반납 (같은 렌트일 내, 반납 시 정산 확인)",
         "pinName": "Las Vegas",
         "url": "https://www.google.com/maps/search/?api=1&query=Las+Vegas",
         "lat": 36.1147,
@@ -627,8 +638,8 @@
         "end": "16:30",
         "hh": 1,
         "mm": 0,
-        "place": "주유 & 렌터카 반납 (LAX 픽업 → LAS 반납)",
-        "memo": "공항 인근 주유소에서 만땅 후 Rental Car Center 반납\n• 반납 후 무료 셔틀로 터미널 3 이동 (약 10분)\n• 차량 내 분실물 확인",
+        "place": "주유 & 렌터카 반납 (SIXT 라스베이거스 렌터카센터)",
+        "memo": "SIXT 반납 — Las Vegas Int Airport 지점 7135 Gilespie St, Suite A (Rental Car Center)\n• 반납 전 만땅 주유, 차량 내 분실물 확인\n• 반납 후 무료 셔틀로 터미널 3 이동 (약 10분)\n• 픽업 시 홀드된 $200 보증금 해제 확인",
         "pinName": "Harry Reid International Airport",
         "url": "https://www.google.com/maps/search/?api=1&query=Harry+Reid+International+Airport+Rental+Car+Center",
         "lat": 36.084,
@@ -680,87 +691,166 @@
     ]
   },
   "exp": {
-    "pre": [
+    "pre": [],
+    "0": [
       {
-        "id": "exp_pre_01",
-        "cat": "transport",
+        "id": "x01f",
+        "cat": "flight",
         "amount": 2470800,
         "cur": "KRW",
-        "memo": "에어프레미아 출국 3인 편도 (YP101)"
+        "memo": "에어프레미아 YP101 인천→LAX 3인 편도 (M2HCUY) · 현대카드 결제"
       },
       {
-        "id": "exp_pre_02",
-        "cat": "transport",
-        "amount": 1036996,
-        "cur": "KRW",
-        "memo": "대한항공 귀국 2인 마일리지 편도 유류세·공항세 (54CODA·54E9MU · 518,498원×2)"
-      },
-      {
-        "id": "exp_pre_03",
+        "id": "x01h",
         "cat": "lodging",
-        "amount": 599.26,
+        "amount": 299.63,
         "cur": "LOCAL",
-        "memo": "LA 러스킨 2박 4/28~30 · 6423387666 · 세금 포함, 추가 숙박세 없음 · 보증금 $100"
+        "memo": "LA 러스킨 1/2박 · 6423387666 · 퀸2 · 세금 포함 · 보증금 $100"
       },
       {
-        "id": "exp_pre_04",
+        "id": "x01c",
+        "cat": "car",
+        "amount": 106.31,
+        "cur": "LOCAL",
+        "memo": "SIXT #9742148136 1/9일 · LAX 10:00 픽업 · BMW3시리즈급 · 자기부담금 0"
+      }
+    ],
+    "1": [
+      {
+        "id": "x02h",
         "cat": "lodging",
-        "amount": 800000,
-        "cur": "KRW",
-        "memo": "LA 후반 2박 예산 (4/30~5/2, 1박당 40만 원)"
-      },
-      {
-        "id": "exp_pre_05",
-        "cat": "transport",
-        "amount": 800.0,
+        "amount": 299.63,
         "cur": "LOCAL",
-        "memo": "렌터카 전 일정 예산 (LAX 픽업 → LAS 반납)"
+        "memo": "LA 러스킨 2/2박 · 6423387666 · 4/26까지 무료취소"
       },
       {
-        "id": "exp_pre_06",
+        "id": "x02c",
+        "cat": "car",
+        "amount": 106.31,
+        "cur": "LOCAL",
+        "memo": "SIXT #9742148136 2/9일"
+      }
+    ],
+    "2": [
+      {
+        "id": "x03h",
+        "cat": "lodging",
+        "amount": 400000,
+        "cur": "KRW",
+        "memo": "LA 후반 1박 예산 · 4/30 (미예약 · 1박 40만 원 기준)"
+      },
+      {
+        "id": "x03c",
+        "cat": "car",
+        "amount": 106.31,
+        "cur": "LOCAL",
+        "memo": "SIXT #9742148136 3/9일"
+      }
+    ],
+    "3": [
+      {
+        "id": "x04h",
+        "cat": "lodging",
+        "amount": 400000,
+        "cur": "KRW",
+        "memo": "LA 후반 2박차 예산 · 5/1 (미예약) · 캐년 선행 시 Maswik 6346044278 대체"
+      },
+      {
+        "id": "x04c",
+        "cat": "car",
+        "amount": 106.31,
+        "cur": "LOCAL",
+        "memo": "SIXT #9742148136 4/9일"
+      }
+    ],
+    "4": [
+      {
+        "id": "x05h",
         "cat": "lodging",
         "amount": 154.3,
         "cur": "LOCAL",
-        "memo": "LV 노부 1박 5/2~3 · 1800766951 · 리조트피 세금 $6.59 별도 → 현장 $160.89"
+        "memo": "LV 노부 1박 1800766951 · 현장 결제 · 리조트피 세금 $6.59 별도 → 약 $160.89"
       },
       {
-        "id": "exp_pre_07",
+        "id": "x05c",
+        "cat": "car",
+        "amount": 106.31,
+        "cur": "LOCAL",
+        "memo": "SIXT #9742148136 5/9일"
+      }
+    ],
+    "5": [
+      {
+        "id": "x06h",
         "cat": "lodging",
         "amount": 175.09,
         "cur": "LOCAL",
-        "memo": "페이지 Home2 Suites 1박 5/3~4 · 1801205849 · 세금 포함, 리조트피·추가 도시세 없음"
+        "memo": "페이지 Home2 Suites 1801205849 · 조식 포함 · 리조트피 없음"
       },
       {
-        "id": "exp_pre_08",
+        "id": "x06c",
+        "cat": "car",
+        "amount": 106.31,
+        "cur": "LOCAL",
+        "memo": "SIXT #9742148136 6/9일"
+      }
+    ],
+    "6": [
+      {
+        "id": "x07h",
         "cat": "lodging",
         "amount": 400.53,
         "cur": "LOCAL",
-        "memo": "Maswik South 2퀸 5/4~5 · 세금 포함, 리조트피 없음 (1킹 $440.09 대안)"
+        "memo": "Maswik South 2퀸 5666880870 · 세금 포함 · 리조트피 없음 (Red Feather $199.54 정리 대기)"
       },
       {
-        "id": "exp_pre_09",
-        "cat": "lodging",
-        "amount": 217.41,
+        "id": "x07c",
+        "cat": "car",
+        "amount": 106.31,
         "cur": "LOCAL",
-        "memo": "LV 폰텐블로 5/5~6 · $155.05 + 리조트피 $62.36 현장 = $217.41"
+        "memo": "SIXT #9742148136 7/9일"
       },
       {
-        "id": "exp_pre_10",
+        "id": "x07t",
         "cat": "sight",
         "amount": 195.0,
         "cur": "LOCAL",
         "memo": "앤텔롭 캐년 X 투어 3인 (5/4 오전, 예상)"
       }
     ],
-    "0": [],
-    "1": [],
-    "2": [],
-    "3": [],
-    "4": [],
-    "5": [],
-    "6": [],
-    "7": [],
-    "8": []
+    "7": [
+      {
+        "id": "x08h",
+        "cat": "lodging",
+        "amount": 255.38,
+        "cur": "LOCAL",
+        "memo": "ARIA 1박 1805594863 · 선결제 $193.02 + 리조트피 $62.36 · 5/1까지 무료취소"
+      },
+      {
+        "id": "x08c",
+        "cat": "car",
+        "amount": 106.31,
+        "cur": "LOCAL",
+        "memo": "SIXT #9742148136 8/9일"
+      }
+    ],
+    "8": [
+      {
+        "id": "x09f",
+        "cat": "flight",
+        "amount": 1036996,
+        "cur": "KRW",
+        "memo": "대한항공 KE006 LAS→ICN 2인 유류세·공항세 (54CODA·54E9MU · 518,498원×2)"
+      },
+      {
+        "id": "x09c",
+        "cat": "car",
+        "amount": 106.27,
+        "cur": "LOCAL",
+        "memo": "SIXT #9742148136 9/9일 · LAS 22:00 반납 예약 (일정상 15:30 조기)"
+      }
+    ]
   },
-  "version": 14
+  "version": 15,
+  "note": "[예산에 넣지 않은 예비·중복 예약 — 총액에 합산하지 않음]\n• 5/4 그랜드캐년: Red Feather Lodge 1800856455 $199.54 (5/1까지 무료취소) · Maswik South 6053325754 $475.69 — Maswik 5666880870 $400.53만 남기고 취소 예정\n• 5/5 라스베이거스: Fontainebleau 1799913851 $217.41 · Vdara 1800801241 $265.47 — ARIA 1805594863 $255.38로 확정, 무료취소 기한 내 정리\n• 5/1 그랜드캐년: Maswik Lodge 6346044278 $440.09 — LA 후반 2박 유지 시 취소, 캐년 선행 변형 시 사용\n• 렌터카: 기존 SIXT 9742135441 $1,169.29는 2026-11-30 취소 완료"
 }
