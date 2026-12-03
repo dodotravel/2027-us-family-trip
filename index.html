@@ -228,7 +228,7 @@ details summary{cursor:pointer;font-weight:600;padding:4px 0}
 .pickpin small{flex:1 1 0;color:var(--sub);font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
 .pickpin span{margin-left:auto;flex:none;color:var(--sub);font-size:18px}
 .cchips{display:flex;flex-wrap:wrap;gap:5px}
-.cchip{flex:1 1 0;min-width:58px;border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:10px;padding:6px 2px;font-size:11px;line-height:1.2;cursor:pointer;text-align:center;white-space:nowrap}
+.cchip{flex:1 1 calc(25% - 5px);min-width:calc(25% - 5px);border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:10px;padding:6px 2px;font-size:11px;line-height:1.2;cursor:pointer;text-align:center;white-space:nowrap}
 .cchip b{display:block;font-size:16px;font-weight:400;margin-bottom:1px}
 .cchip.on{background:var(--accent);border-color:var(--accent);color:#fff}
 .exr{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
@@ -1046,7 +1046,7 @@ const expDayTotal=(t,k)=>expGet(t,k).reduce((s,e)=>s+expKRW(t,e),0);
 const expTotal=t=>expKeys(t).reduce((s,k)=>s+expDayTotal(t,k),0);
 const expByCat=t=>{const o={};CATS.forEach(c=>o[c[0]]=0);expKeys(t).forEach(k=>expGet(t,k).forEach(e=>{o[catOf(e.cat)[0]]+=expKRW(t,e)}));return o};
 const expLabel=k=>k==='pre'?'사전준비':(k+1)+'일차';
-const curTxt=(t,v)=>t.currency==='USD'?'$'+fmt2(v):fmt2(v)+' '+t.currency;
+const curTxt=(t,v)=>t.currency==='USD'?'$'+v.toLocaleString('ko-KR',{minimumFractionDigits:2,maximumFractionDigits:2}):fmt2(v)+' '+t.currency;
 const expAmtTxt=(t,e)=>e.cur==='LOCAL'&&t.currency!=='KRW'?`${curTxt(t,+e.amount)}<small>≈ ₩${fmt(expKRW(t,e))}</small>`:`₩${fmt(+e.amount)}`;
 const expMoney=(t,k)=>`₩${fmt(k)}`+(t.currency!=='KRW'&&t.rate?`<small style="display:block;font-weight:500;color:var(--sub);font-size:12px">≈ ${fmt(k/t.rate)} ${t.currency}</small>`:'');
 function expTabs(t,cur,fn){const keys=expKeys(t);let h=`<div class="tabs${keys.length<=4?' fit':''}">`;
@@ -1087,12 +1087,11 @@ function screenExp(){const t=trip();const n=dayCount(t);
   const gsum=g=>g[2].reduce((s,c)=>s+(byCat[c]||0),0);
   const fIn=e=>expFIn(e,f);
   const daySum=x=>expGet(t,x).filter(fIn).reduce((s,e)=>s+expKRW(t,e),0);
-  const allDays=expKeys(t).filter(x=>expGet(t,x).length);
   const days=expKeys(t).filter(x=>expGet(t,x).some(fIn));
   const fTotal=days.reduce((s,x)=>s+daySum(x),0);
   const maxG=Math.max(1,...EXF.slice(1).map(gsum));
   const ov=`<div class="card ovcard"><div class="ovtop"><div><small>${f==='all'?'여행 전체 지출 (예상)':expFLab(f)+' 지출'}</small><b>₩${fmt(fTotal)}</b>${foreign&&t.rate?`<em>≈ ${fmt(fTotal/t.rate)} ${t.currency}</em>`:''}</div><button class="btn ghost xs" onclick="openExpModal()">일자별 전체 내역</button></div><div class="ovbars">${EXF.slice(1).map(g=>{const v=gsum(g);return `<button class="ovb ${f===g[0]?'on':''}" onclick="selExpF('${g[0]}')"><span class="ovn">${expFIco(g[0])} ${g[1]}</span><span class="ovar"><i style="width:${Math.round(v/maxG*100)}%"></i></span><b>₩${fmt(v)}</b></button>`}).join('')}</div></div>`;
-  const chips=`<div class="fchips">${EXF.map(g=>`<button class="fchip ${f===g[0]?'on':''}" onclick="selExpF('${g[0]}')">${g[0]==='all'?'전체':expFIco(g[0])+' '+g[1]}<span>${g[0]==='all'?allDays.length+'일':Math.round(gsum(g)/Math.max(1,total)*100)+'%'}</span></button>`).join('')}</div>`;
+  const chips=`<div class="fchips">${EXF.map(g=>`<button class="fchip ${f===g[0]?'on':''}" onclick="selExpF('${g[0]}')">${g[0]==='all'?'전체':expFIco(g[0])+' '+g[1]}</button>`).join('')}</div>`;
   const form=`<div class="card xcard"><h2 style="margin:0 0 8px">${S.eedit?'지출 수정':'지출 추가'}</h2><div class="muted" style="font-size:12.5px;margin-bottom:10px">일자를 고르고 금액을 넣으면 그날 예산에 바로 반영돼요. 위 목록의 연필 아이콘으로도 수정할 수 있어요.</div>${expTabs(t,k,'selEDay')}<div class="esel">${expLabel(k)} · ${k==='pre'?'출발 전':dlabel(dateOfDay(t,k))} · 현재 ₩${fmt(expDayTotal(t,k))}</div><div class="cchips">${CATS.map(c=>`<button class="cchip ${c[0]===cat?'on':''}" data-c="${c[0]}" onclick="setECat('${c[0]}')"><b>${c[2]}</b>${c[1]}</button>`).join('')}</div><div class="inl" style="margin-top:10px"><input id="expAmt" type="number" inputmode="decimal" placeholder="금액" onkeydown="if(event.key==='Enter')addExp()">${foreign?`<select onchange="setECur(this.value)"><option value="LOCAL" ${cur==='LOCAL'?'selected':''}>${esc(t.currency)}</option><option value="KRW" ${cur==='KRW'?'selected':''}>원(KRW)</option></select>`:'<small>원</small>'}</div><input id="expMemo" style="margin-top:8px" placeholder="내용 (예: ARIA 1박 · 리조트피 포함)" maxlength="200" onkeydown="if(event.key==='Enter')addExp()"><button class="btn block" style="margin-top:10px" onclick="addExp()">${S.eedit?'수정 저장':'저장'}</button>${S.eedit?'<button class="btn block ghost" style="margin-top:8px" onclick="cancelEdit()">취소</button>':''}</div>`;
   const note=t.note?`<details class="notec"><summary>📝 예비·중복 예약 메모 (예산 미포함)</summary><div>${esc(t.note).replace(/\n/g,'<br>')}</div></details>`:'';
   return `<div style="height:6px"></div>${ov}${chips}<div class="exdh2">📅 일자별 <span>${f==='all'?'전체 카테고리':expFLab(f)}${fTotal?' · ₩'+fmt(fTotal):''}</span></div>${days.length?days.map(x=>expDayCard(t,x,f)).join(''):`<div class="card muted" style="text-align:center;padding:24px">${f==='all'?'아직 입력한 지출이 없어요.':'이 카테고리의 지출이 없어요.'}</div>`}${form}${note}`}
