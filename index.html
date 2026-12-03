@@ -1110,7 +1110,7 @@ function drawExpFull(){const t=trip();if(!t)return;const keys=expKeys(t),cur=S.x
   const total=scope.reduce((a,k)=>a+sum(k),0),count=scope.reduce((a,k)=>a+shown(k).length,0);
   const fcn=fc==='all'?'':expFLab(fc);
   const row=e=>{const c=catOf(e.cat);return `<div class="exr ro"><div class="em"><span class="clab" data-c="${c[0]}">${c[1]}</span>${e.memo?`<b class="mm">${esc(e.memo)}</b>`:''}</div><div class="ea">${expAmtTxt(t,e)}</div></div>`};
-  const chips=`<div class="fchips">${EXF.map(g=>{const v=g[0]==='all'?inScope.reduce((a,e)=>a+expKRW(t,e),0):inScope.filter(e=>expFIn(e,g[0])).reduce((a,e)=>a+expKRW(t,e),0);return `<button class="fchip ${fc===g[0]?'on':''}" onclick="selXCat('${g[0]}')">${g[0]==='all'?'전체':expFIco(g[0])+' '+g[1]}<span>₩${fmt(v)}</span></button>`}).join('')}</div>`;
+  const chips=`<div class="fchips">${EXF.map(g=>{const v=g[0]==='all'?inScope.reduce((a,e)=>a+expKRW(t,e),0):inScope.filter(e=>expFIn(e,g[0])).reduce((a,e)=>a+expKRW(t,e),0);return g[0]!=='all'&&!v&&fc!==g[0]?'':`<button class="fchip ${fc===g[0]?'on':''}" onclick="selXCat('${g[0]}')">${g[0]==='all'?'전체':expFIco(g[0])+' '+g[1]}<span>₩${fmt(v)}</span></button>`}).join('')}</div>`;
   const head=cur==='all'?`<b>전체</b><span>${fcn||'모든 지출'} · ${count}건</span>`:`<b>${expLabel(cur)}</b><span>${cur==='pre'?'출발 전':dlabel(dateOfDay(t,cur))}${fcn?' · '+fcn:''} · ${count}건</span>`;
   let body=`<div class="dsum"><div>${head}</div><div class="dm" style="white-space:nowrap">${expMoney(t,total).replace('display:block','display:inline;margin-left:6px')}</div></div>${chips}`;
   const days=scope.filter(k=>shown(k).length);
